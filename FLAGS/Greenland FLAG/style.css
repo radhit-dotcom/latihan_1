@@ -1,0 +1,40 @@
+#flag{
+    width: 400px;
+    height: 350px;
+    border:1px solid;
+    display: flex;
+    flex-direction: column;
+}
+
+#top{
+    width: 100%;
+    height: 50%;
+    background-color: white;
+}
+
+#down{
+    width: 100%;
+    height: 50%;
+    background-color: red;
+}
+
+#circle{
+    width:150px;
+    height:150px;
+    background-color: black;
+    border-radius: 1000px;
+    position: absolute;
+    top: 110;
+    left: 44;
+    overflow: hidden;
+}
+
+#red{
+    background-color: red;
+    height: 50%;
+}
+
+#white{
+    background-color: white;
+    height: 50%;
+}
